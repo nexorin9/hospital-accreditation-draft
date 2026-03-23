@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+venv/
+.venv/
+
+# Cache and data
+.cache/
+data/
+logs/
+
+# build artifacts
+__pycache__/
+.dist/
+build/
+coverage/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Test
+.jest/
+.nyc_output/
+
+# Other
+score.json
+.tmp/
+tmp/
+temp/
+
+# Migration
+.migrations.json
+.migration-marker
+.directory-migration-marker
+migrations/.backup/

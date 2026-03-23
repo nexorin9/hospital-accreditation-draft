@@ -1,0 +1,483 @@
+{
+  "version": "2023",
+  "title": "三级医院评审标准（2023年版）",
+  "description": "基于2023年版三级医院评审标准构建的条款模板",
+  "chapters": [
+    {
+      "id": "chapter-1",
+      "title": "医疗质量与安全",
+      "description": "涵盖医疗质量管理、医疗安全、患者安全目标等内容",
+      "sections": [
+        {
+          "id": "section-1-1",
+          "title": "质量管理体系",
+          "clauses": [
+            {
+              "id": "clause-1-1-1",
+              "title": "质量管理体系与持续改进",
+              "description": "建立完整的医疗质量管理体系，实施持续改进机制",
+              "scoringPoints": [
+                {
+                  "id": "point-1-1-1-1",
+                  "description": "设立质量管理组织，明确职责分工",
+                  "evidenceRequired": ["组织文件", "职责文件"]
+                },
+                {
+                  "id": "point-1-1-1-2",
+                  "description": "制定质量与安全管理工作计划并组织实施",
+                  "evidenceRequired": ["年度计划", "实施记录"]
+                },
+                {
+                  "id": "point-1-1-1-3",
+                  "description": "建立质量管理体系，常态化开展质量管理工作",
+                  "evidenceRequired": ["管理文件", "工作记录"]
+                }
+              ],
+              "requiredData": ["staffStats", "revenue"],
+              "chapterId": "chapter-1",
+              "sectionId": "section-1-1"
+            },
+            {
+              "id": "clause-1-1-2",
+              "title": "科室质量管理与持续改进",
+              "description": "科室建立质量小组，开展质控活动",
+              "scoringPoints": [
+                {
+                  "id": "point-1-1-2-1",
+                  "description": "科室成立质控小组，职责明确",
+                  "evidenceRequired": ["科室文件", "质控小组名单"]
+                },
+                {
+                  "id": "point-1-1-2-2",
+                  "description": "制定本科室质量管理工作计划并实施",
+                  "evidenceRequired": ["年度计划", "季度计划"]
+                },
+                {
+                  "id": "point-1-1-2-3",
+                  "description": "定期开展质量自查和持续改进活动",
+                  "evidenceRequired": ["自查记录", "改进记录"]
+                }
+              ],
+              "requiredData": ["staffStats"],
+              "chapterId": "chapter-1",
+              "sectionId": "section-1-1"
+            }
+          ]
+        },
+        {
+          "id": "section-1-2",
+          "title": "医疗安全与患者安全",
+          "clauses": [
+            {
+              "id": "clause-1-2-1",
+              "title": "医疗安全管理与持续改进",
+              "description": "建立医疗安全（不良）事件管理体系",
+              "scoringPoints": [
+                {
+                  "id": "point-1-2-1-1",
+                  "description": "建立医疗安全（不良）事件管理相关制度",
+                  "evidenceRequired": ["制度文件"]
+                },
+                {
+                  "id": "point-1-2-1-2",
+                  "description": "主动报告医疗安全（不良）事件",
+                  "evidenceRequired": ["事件报告记录"]
+                },
+                {
+                  "id": "point-1-2-1-3",
+                  "description": "安全隐患的识别与整改",
+                  "evidenceRequired": ["隐患记录", "整改记录"]
+                }
+              ],
+              "requiredData": ["examinations"],
+              "chapterId": "chapter-1",
+              "sectionId": "section-1-2"
+            },
+            {
+              "id": "clause-1-2-2",
+              "title": "患者安全目标",
+              "description": "落实患者安全目标，减少患者伤害",
+              "scoringPoints": [
+                {
+                  "id": "point-1-2-2-1",
+                  "description": "准确识别患者身份",
+                  "evidenceRequired": ["制度文件", "执行记录"]
+                },
+                {
+                  "id": "point-1-2-2-2",
+                  "description": "改善全员医患沟通",
+                  "evidenceRequired": ["制度文件", "沟通记录"]
+                },
+                {
+                  "id": "point-1-2-2-3",
+                  "description": "加强用药安全管理",
+                  "evidenceRequired": ["制度文件", "巡查记录"]
+                }
+              ],
+              "requiredData": ["diagnoses", "procedures"],
+              "chapterId": "chapter-1",
+              "sectionId": "section-1-2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-2",
+      "title": "护理",
+      "description": "涵盖护理质量、护理管理、护理服务等内容",
+      "sections": [
+        {
+          "id": "section-2-1",
+          "title": "护理质量管理体系",
+          "clauses": [
+            {
+              "id": "clause-2-1-1",
+              "title": "护理质量管理组织体系",
+              "description": "建立三级护理质量管理委员会",
+              "scoringPoints": [
+                {
+                  "id": "point-2-1-1-1",
+                  "description": "建立护理质量管理组织体系",
+                  "evidenceRequired": ["组织文件", "委员会名单"]
+                },
+                {
+                  "id": "point-2-1-1-2",
+                  "description": "明确各级护理质控小组职责",
+                  "evidenceRequired": ["职责文件", "工作制度"]
+                },
+                {
+                  "id": "point-2-1-1-3",
+                  "description": "定期开展护理质量检查与评价",
+                  "evidenceRequired": ["检查记录", "评价记录"]
+                }
+              ],
+              "requiredData": ["staffStats"],
+              "chapterId": "chapter-2",
+              "sectionId": "section-2-1"
+            },
+            {
+              "id": "clause-2-1-2",
+              "title": "护理质量监测与持续改进",
+              "description": "开展护理质量监测，持续改进护理服务",
+              "scoringPoints": [
+                {
+                  "id": "point-2-1-2-1",
+                  "description": "建立护理质量监测指标体系",
+                  "evidenceRequired": ["指标文件"]
+                },
+                {
+                  "id": "point-2-1-2-2",
+                  "description": "定期开展护理质量监测数据分析",
+                  "evidenceRequired": ["分析报告", "数据记录"]
+                },
+                {
+                  "id": "point-2-1-2-3",
+                  "description": "实施护理质量持续改进项目",
+                  "evidenceRequired": ["改进项目", "改进记录"]
+                }
+              ],
+              "requiredData": ["staffStats"],
+              "chapterId": "chapter-2",
+              "sectionId": "section-2-1"
+            }
+          ]
+        },
+        {
+          "id": "section-2-2",
+          "title": "护理管理",
+          "clauses": [
+            {
+              "id": "clause-2-2-1",
+              "title": "护理人员管理",
+              "description": "规范护理人员资质管理与培训",
+              "scoringPoints": [
+                {
+                  "id": "point-2-2-1-1",
+                  "description": "护理人员资质管理符合要求",
+                  "evidenceRequired": ["资质文件", "档案记录"]
+                },
+                {
+                  "id": "point-2-2-1-2",
+                  "description": "开展护理人员岗位培训与继续教育",
+                  "evidenceRequired": ["培训计划", "培训记录"]
+                },
+                {
+                  "id": "point-2-2-1-3",
+                  "description": "建立护理人员技术档案",
+                  "evidenceRequired": ["技术档案", "考核记录"]
+                }
+              ],
+              "requiredData": ["staffStats"],
+              "chapterId": "chapter-2",
+              "sectionId": "section-2-2"
+            },
+            {
+              "id": "clause-2-2-2",
+              "title": "护理制度与规程",
+              "description": "健全护理规章制度和技术规范",
+              "scoringPoints": [
+                {
+                  "id": "point-2-2-2-1",
+                  "description": "建立并落实各项护理规章制度",
+                  "evidenceRequired": ["制度文件", "执行记录"]
+                },
+                {
+                  "id": "point-2-2-2-2",
+                  "description": "制定并落实护理技术操作规程",
+                  "evidenceRequired": ["操作规程", "培训记录"]
+                },
+                {
+                  "id": "point-2-2-2-3",
+                  "description": "定期修订护理制度与规程",
+                  "evidenceRequired": ["修订记录", "版本文件"]
+                }
+              ],
+              "requiredData": ["staffStats"],
+              "chapterId": "chapter-2",
+              "sectionId": "section-2-2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-3",
+      "title": "医技",
+      "description": "涵盖医学影像、检验、病理、超声等医技科室",
+      "sections": [
+        {
+          "id": "section-3-1",
+          "title": "医学质量管理",
+          "clauses": [
+            {
+              "id": "clause-3-1-1",
+              "title": "医技质量管理组织",
+              "description": "建立医技科室质量管理体系",
+              "scoringPoints": [
+                {
+                  "id": "point-3-1-1-1",
+                  "description": "设立医技科室质量小组",
+                  "evidenceRequired": ["组织文件", "质控小组名单"]
+                },
+                {
+                  "id": "point-3-1-1-2",
+                  "description": "制定医技质量管理工作计划",
+                  "evidenceRequired": ["年度计划", "季度计划"]
+                },
+                {
+                  "id": "point-3-1-1-3",
+                  "description": "定期开展质量自查与持续改进",
+                  "evidenceRequired": ["自查记录", "改进记录"]
+                }
+              ],
+              "requiredData": ["staffStats"],
+              "chapterId": "chapter-3",
+              "sectionId": "section-3-1"
+            },
+            {
+              "id": "clause-3-1-2",
+              "title": "医技质量监测指标",
+              "description": "建立医技质量监测指标并定期分析",
+              "scoringPoints": [
+                {
+                  "id": "point-3-1-2-1",
+                  "description": "建立医技质量监测指标体系",
+                  "evidenceRequired": ["指标文件"]
+                },
+                {
+                  "id": "point-3-1-2-2",
+                  "description": "定期开展质量监测数据分析",
+                  "evidenceRequired": ["分析报告", "数据记录"]
+                },
+                {
+                  "id": "point-3-1-2-3",
+                  "description": "应用质量监测结果持续改进",
+                  "evidenceRequired": ["改进记录", "效果评价"]
+                }
+              ],
+              "requiredData": ["examinations"],
+              "chapterId": "chapter-3",
+              "sectionId": "section-3-1"
+            }
+          ]
+        },
+        {
+          "id": "section-3-2",
+          "title": "技术规范与操作规程",
+          "clauses": [
+            {
+              "id": "clause-3-2-1",
+              "title": "技术规范执行",
+              "description": "严格执行各项技术操作规范",
+              "scoringPoints": [
+                {
+                  "id": "point-3-2-1-1",
+                  "description": "建立健全各项技术规范",
+                  "evidenceRequired": ["技术规范文件"]
+                },
+                {
+                  "id": "point-3-2-1-2",
+                  "description": "严格执行技术操作规程",
+                  "evidenceRequired": ["操作记录", "质控记录"]
+                },
+                {
+                  "id": "point-3-2-1-3",
+                  "description": "定期开展技术规范培训与考核",
+                  "evidenceRequired": ["培训记录", "考核记录"]
+                }
+              ],
+              "requiredData": ["examinations"],
+              "chapterId": "chapter-3",
+              "sectionId": "section-3-2"
+            },
+            {
+              "id": "clause-3-2-2",
+              "title": "设备设施管理",
+              "description": "加强设备设施管理，保障医疗安全",
+              "scoringPoints": [
+                {
+                  "id": "point-3-2-2-1",
+                  "description": "设备设施配置符合要求",
+                  "evidenceRequired": ["设备清单", "验收记录"]
+                },
+                {
+                  "id": "point-3-2-2-2",
+                  "description": "设备设施定期维护与校准",
+                  "evidenceRequired": ["维护记录", "校准记录"]
+                },
+                {
+                  "id": "point-3-2-2-3",
+                  "description": "建立设备应急预案",
+                  "evidenceRequired": ["应急预案", "演练记录"]
+                }
+              ],
+              "requiredData": ["staffStats"],
+              "chapterId": "chapter-3",
+              "sectionId": "section-3-2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-4",
+      "title": "急诊",
+      "description": "涵盖急诊科建设、急诊医疗质量管理等内容",
+      "sections": [
+        {
+          "id": "section-4-1",
+          "title": "急诊医疗质量管理",
+          "clauses": [
+            {
+              "id": "clause-4-1-1",
+              "title": "急诊组织体系与职责",
+              "description": "建立急诊医疗质量管理体系",
+              "scoringPoints": [
+                {
+                  "id": "point-4-1-1-1",
+                  "description": "急诊科设置符合标准",
+                  "evidenceRequired": ["设置文件", "验收记录"]
+                },
+                {
+                  "id": "point-4-1-1-2",
+                  "description": "明确各级人员职责",
+                  "evidenceRequired": ["职责文件", "岗位说明书"]
+                },
+                {
+                  "id": "point-4-1-1-3",
+                  "description": "建立急诊质量管理制度",
+                  "evidenceRequired": ["制度文件", "工作制度"]
+                }
+              ],
+              "requiredData": ["staffStats"],
+              "chapterId": "chapter-4",
+              "sectionId": "section-4-1"
+            },
+            {
+              "id": "clause-4-1-2",
+              "title": "急诊医疗质量监测",
+              "description": "开展急诊医疗质量监测与持续改进",
+              "scoringPoints": [
+                {
+                  "id": "point-4-1-2-1",
+                  "description": "建立急诊质量监测指标体系",
+                  "evidenceRequired": ["指标文件"]
+                },
+                {
+                  "id": "point-4-1-2-2",
+                  "description": "定期开展急诊质量监测数据分析",
+                  "evidenceRequired": ["分析报告", "数据记录"]
+                },
+                {
+                  "id": "point-4-1-2-3",
+                  "description": "实施急诊质量持续改进项目",
+                  "evidenceRequired": ["改进项目", "改进记录"]
+                }
+              ],
+              "requiredData": ["diagnoses", "procedures"],
+              "chapterId": "chapter-4",
+              "sectionId": "section-4-1"
+            }
+          ]
+        },
+        {
+          "id": "section-4-2",
+          "title": "急诊流程与效率",
+          "clauses": [
+            {
+              "id": "clause-4-2-1",
+              "title": "急诊流程优化",
+              "description": "优化急诊流程，提高救治效率",
+              "scoringPoints": [
+                {
+                  "id": "point-4-2-1-1",
+                  "description": "建立急诊绿色通道",
+                  "evidenceRequired": ["流程文件", "标识记录"]
+                },
+                {
+                  "id": "point-4-2-1-2",
+                  "description": "落实急诊优先原则",
+                  "evidenceRequired": ["优先制度", "执行记录"]
+                },
+                {
+                  "id": "point-4-2-1-3",
+                  "description": "持续优化急诊流程",
+                  "evidenceRequired": ["优化记录", "效果评价"]
+                }
+              ],
+              "requiredData": ["outpatientStats"],
+              "chapterId": "chapter-4",
+              "sectionId": "section-4-2"
+            },
+            {
+              "id": "clause-4-2-2",
+              "title": "急诊资源配置",
+              "description": "合理配置急诊资源，保障救治能力",
+              "scoringPoints": [
+                {
+                  "id": "point-4-2-2-1",
+                  "description": "急诊床位与设备配置符合标准",
+                  "evidenceRequired": ["配置清单", "验收记录"]
+                },
+                {
+                  "id": "point-4-2-2-2",
+                  "description": "急诊人员配备符合要求",
+                  "evidenceRequired": ["人员名单", "资质文件"]
+                },
+                {
+                  "id": "point-4-2-2-3",
+                  "description": "定期开展急诊培训与演练",
+                  "evidenceRequired": ["培训记录", "演练记录"]
+                }
+              ],
+              "requiredData": ["staffStats"],
+              "chapterId": "chapter-4",
+              "sectionId": "section-4-2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

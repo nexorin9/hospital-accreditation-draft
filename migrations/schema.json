@@ -1,0 +1,41 @@
+{
+  "version": "1.0.0",
+  "description": "等级评审报告数据存储 schema",
+  "collections": {
+    "reports": {
+      "fields": {
+        "id": "string",
+        "title": "string",
+        "department": "string",
+        "generatedAt": "string (ISO 8601)",
+        "version": "string",
+        "confidenceScore": "number (0-100)",
+        "evidenceCount": "number",
+        "sections": "array",
+        "rawDataHash": "string (MD5)",
+        "metadata": "object"
+      }
+    },
+    "templates": {
+      "fields": {
+        "id": "string",
+        "name": "string",
+        "version": "string",
+        "type": "accreditation-2023",
+        "lastModified": "string (ISO 8601)",
+        "content": "object"
+      }
+    },
+    "history": {
+      "fields": {
+        "id": "string",
+        "action": "string (generate|update|delete|export)",
+        "targetType": "string (report|template)",
+        "targetId": "string",
+        "userId": "string",
+        "timestamp": "string (ISO 8601)",
+        "metadata": "object"
+      }
+    }
+  }
+}
